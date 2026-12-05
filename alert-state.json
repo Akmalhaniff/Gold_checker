@@ -1,9 +1,9 @@
 {
   "purity": "916",
   "target": 468.0,
-  "below": true,
-  "last_price": 450.62,
-  "checked": "30 Nov 2026, 09:28 AM",
+  "below": false,
+  "last_price": 468.07,
+  "checked": "06 Dec 2026, 07:19 AM",
   "tg_offset": 92918714,
   "daily_date": "2026-11-30",
   "daily_price": 450.62,
